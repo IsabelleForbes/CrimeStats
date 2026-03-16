@@ -36,3 +36,4 @@ Crime data sourced from four UK police forces:
 - pandas
 - numpy
 - matplotlib
+- seaborn
